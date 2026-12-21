@@ -1,5 +1,6 @@
 """Exercise refresh failure isolation on a private copy of the released data."""
 
+import io
 import json
 import os
 import shutil
@@ -45,7 +46,9 @@ class Updates(unittest.TestCase):
                 )
 
             with patch.object(build, "bank", side_effect=refresh) as bank:
-                assets.update()
+                with patch("sys.stdout", new_callable=io.StringIO) as output:
+                    assets.update()
+                    self.assertIn("interrupted download", output.getvalue())
                 self.assertEqual(bank.call_count, 3)
             self.assertEqual(Path(".cache/failed.txt").read_text(), "gdp")
             after = build.load(build.catalog)
