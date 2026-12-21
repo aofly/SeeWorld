@@ -18,3 +18,7 @@
 - 从上游再生成时使用 Python 3.12 虚拟环境、Node 22+，安装 requirements.txt 后执行 python scripts/build.py。使用空的 .cache 与 public/data 目录。构建中会下载固定版 cnmaps-data、分期导出所需脚本、Natural Earth、年鉴图表、WDI 与高程瓦片。只分发处理结果。镜像修订及依赖版本可能改变二进制结果，精确还原应采用 Release。
 - python scripts/assets.py pack 仅试打包。维护者在检查完成、源码提交可访问后可运行 publish，按内容摘要创建版本化 Release，成功后再提交清单。增量更新只重发发生变化的数据组。若改变行政索引，需要重新检查指标匹配。上游区划变更当前不自动跨年合并。
 - update 从最近发布版本起步，分别更新三项 WDI。校验失败保留对应旧文件并写入 .cache/failed.txt。实际值未变化的检查只刷新检查元数据，不新增处理记录，最近保留 12 条内容变更。每月 1 日 04:17 UTC 为计划时间，GitHub 可能延迟。其余来源固定版本，需复核许可、口径、几何与摘要后再升级。
+
+## 异常处理与回滚
+
+如果 WDI 某项下载、表头、覆盖或解析异常，该项回退到已核验的上一个文件，其他项继续执行。总体验收或 Release 验证失败时不提交新清单。检查 Actions 日志后可在工作流界面重跑。需要回滚时以新提交恢复上一个有效版本的 data/manifest.json，重新构建，保留旧 Release 以支持重现。运行 python scripts/test_update.py 可用隔离目录模拟一次中断并校验其他两项的内容与时间语义。

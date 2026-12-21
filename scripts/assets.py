@@ -148,6 +148,7 @@ def update():
     import build
 
     restore()
+    (cache / "failed.txt").unlink(missing_ok=True)
     failed = []
     catalog = out / "catalog.json"
     for k in metrics:

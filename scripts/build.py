@@ -72,6 +72,7 @@ def record(
     old = rows.get(key, {})
     if old.get("hash") == digest:
         rows[key]["checked"] = now()
+        rows[key]["updated"] = updated
     else:
         rows[key] = dict(
             name=name,
@@ -299,6 +300,8 @@ def bank(key, refresh=False):
     path = out / (key + ".json")
     n = sum(map(len, series.values()))
     assert len(series) > 175 and n > 4500 and "CHN" in series and max(years) >= "2024"
+    assert all(v > 0 for values in series.values() for v in values.values())
+    assert sum("2024" in r for r in series.values()) >= 170
     if path.exists():
         old = load(path)
         assert n >= 0.98 * sum(map(len, old.values())) and set(old) <= set(series)
