@@ -1,0 +1,206 @@
+{
+  "assets": {
+    "atlas": {
+      "tag": "atlas-02f8e62b8b92",
+      "sha256": "1308e604f2623cd2121e2ce096129bc373e7835a74191114edf3494bd6cb18a5"
+    },
+    "wdi": {
+      "tag": "wdi-4d34787f38da",
+      "sha256": "c24f35f4c79453d92a527512066376bae2b55fca37042074bcfe9fbf5a21cabe"
+    }
+  },
+  "catalog": {
+    "admin": {
+      "name": "中国区划与世界边界",
+      "source": "cnmaps-data 1.1.2",
+      "url": "https://github.com/cnmetlab/cnmaps-data",
+      "kind": "社区整理",
+      "period": "实际日期未知",
+      "coverage": "256 个国家和地区 · 34 个省级 · 333 个地级 · 2870 个县级",
+      "limit": "高德来源中国区划与世界银行国界衔接。世界记录含争议区，地级按展示层级计，直辖市直接列区县，台湾仅省级。经纬度按包内原值，坐标转换细节未核实。标签为面内计算点。简化边界仅供学习，非标准地图。",
+      "size": 15185684,
+      "files": 366,
+      "hash": "78a9c8c1e8f50b8e921ee7893dc8adf79de1436339229c6825301b42ca83854e",
+      "acquired": "2026-12-21T04:02:32+00:00",
+      "processed": "2026-12-21T04:02:53+00:00",
+      "updated": null,
+      "checked": "2026-12-21T04:02:53+00:00",
+      "published": "2026-12-21T04:04:10Z",
+      "log": [
+        {
+          "time": "2026-12-21T04:02:53+00:00",
+          "hash": "78a9c8c1e8",
+          "coverage": "256 个国家和地区 · 34 个省级 · 333 个地级 · 2870 个县级"
+        }
+      ]
+    },
+    "cn": {
+      "name": "分地区人口与经济",
+      "source": "国家统计局 · 中国统计年鉴 2025",
+      "url": "https://www.stats.gov.cn/sj/ndsj/2025/",
+      "kind": "官方统计",
+      "period": "人口 2015–2024 · 经济 2024",
+      "coverage": "31 个省级地区 · 372 个观测值",
+      "limit": "人工摘录表 2-5、3-9。人口为年末数，不含现役军人。地区生产总值按当年价格，初步核算。港澳台无同表数据。驻地为编辑补充。",
+      "size": 6179,
+      "files": 1,
+      "hash": "6b8f7e8a01f7690aa10b0e25d2790c6710b2b565ba7277435a52c3061beb273f",
+      "acquired": "2026-12-21T04:03:05+00:00",
+      "processed": "2026-12-21T04:03:05+00:00",
+      "updated": null,
+      "checked": "2026-12-21T04:03:05+00:00",
+      "published": "2026-12-21T04:04:10Z",
+      "log": [
+        {
+          "time": "2026-12-21T04:03:05+00:00",
+          "hash": "6b8f7e8a01",
+          "coverage": "31 个省级地区 · 372 个观测值"
+        }
+      ]
+    },
+    "pop": {
+      "name": "世界人口",
+      "source": "世界银行 · WDI",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "kind": "国际统计",
+      "period": "1990–2025",
+      "coverage": "214 个经济体 · 7704 个观测值",
+      "limit": "年中人口估计，按常住人口口径。仅纳入可匹配世界边界的经济体。年份覆盖不齐，缺失不补零。CC BY 4.0。",
+      "size": 133107,
+      "files": 1,
+      "hash": "73447c16e5eb6697f11dbd623255f29c335a5bd9166d7fcd47fc628a53fc82ff",
+      "acquired": "2026-12-21T04:03:05+00:00",
+      "processed": "2026-12-21T04:03:05+00:00",
+      "updated": "2026-12-16",
+      "checked": "2026-12-21T04:03:05+00:00",
+      "published": "2026-12-21T04:04:13Z",
+      "log": [
+        {
+          "time": "2026-12-21T04:03:05+00:00",
+          "hash": "73447c16e5",
+          "coverage": "214 个经济体 · 7704 个观测值"
+        }
+      ]
+    },
+    "gdp": {
+      "name": "世界 GDP",
+      "source": "世界银行 · WDI",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "kind": "国际统计",
+      "period": "1990–2025",
+      "coverage": "211 个经济体 · 7316 个观测值",
+      "limit": "现价美元，受汇率、通胀和统计修订影响。仅纳入可匹配世界边界的经济体。年份覆盖不齐，缺失不补零。CC BY 4.0。",
+      "size": 173927,
+      "files": 1,
+      "hash": "0d7c11bf13ded3329d00006605e50bcb178c50dc7ea66a8f0765de6c8e0b8263",
+      "acquired": "2026-12-21T04:03:05+00:00",
+      "processed": "2026-12-21T04:03:05+00:00",
+      "updated": "2026-12-16",
+      "checked": "2026-12-21T04:03:05+00:00",
+      "published": "2026-12-21T04:04:13Z",
+      "log": [
+        {
+          "time": "2026-12-21T04:03:05+00:00",
+          "hash": "0d7c11bf13",
+          "coverage": "211 个经济体 · 7316 个观测值"
+        }
+      ]
+    },
+    "per": {
+      "name": "世界人均 GDP",
+      "source": "世界银行 · WDI",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+      "kind": "国际统计",
+      "period": "1990–2025",
+      "coverage": "211 个经济体 · 7316 个观测值",
+      "limit": "现价美元，受汇率、通胀和统计修订影响。仅纳入可匹配世界边界的经济体。年份覆盖不齐，缺失不补零。CC BY 4.0。",
+      "size": 176338,
+      "files": 1,
+      "hash": "6bad3a86c43d9438fbc2b25a86269dbc8e8ba270cd56f0261e35727e7d6518b8",
+      "acquired": "2026-12-21T04:03:05+00:00",
+      "processed": "2026-12-21T04:03:05+00:00",
+      "updated": "2026-12-16",
+      "checked": "2026-12-21T04:03:05+00:00",
+      "published": "2026-12-21T04:04:13Z",
+      "log": [
+        {
+          "time": "2026-12-21T04:03:05+00:00",
+          "hash": "6bad3a86c4",
+          "coverage": "211 个经济体 · 7316 个观测值"
+        }
+      ]
+    },
+    "history": {
+      "name": "中国历史疆域",
+      "source": "江山时序 · DeanChensj",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "kind": "历史重建",
+      "period": "前 403 年至 1948 年",
+      "coverage": "17 个时期 · 230 幅分期图",
+      "limit": "© 2026 DeanChensj · GPL-3.0。由 caa141d 版导出政权与一级区划，未使用受限府州数据。边界、称谓和分期存在不确定性。",
+      "size": 65791267,
+      "files": 231,
+      "hash": "357a936dd1f5f43ac7c86999d888589951aae3c6780cf55d3c8dbb170988f749",
+      "acquired": "2026-12-21T04:03:06+00:00",
+      "processed": "2026-12-21T04:03:12+00:00",
+      "updated": null,
+      "checked": "2026-12-21T04:03:12+00:00",
+      "published": "2026-12-21T04:04:10Z",
+      "log": [
+        {
+          "time": "2026-12-21T04:03:12+00:00",
+          "hash": "357a936dd1",
+          "coverage": "17 个时期 · 230 幅分期图"
+        }
+      ]
+    },
+    "water": {
+      "name": "河流、湖泊与城市点位",
+      "source": "Natural Earth 1:10m",
+      "url": "https://www.naturalearthdata.com/",
+      "kind": "公开制图",
+      "period": "实际日期未知",
+      "coverage": "2115 段河流或湖面 · 235 个点位",
+      "limit": "公共领域。按显示等级筛选，河流可能分段。部分中文名称为旧称，点位仅用于标注。",
+      "size": 1461013,
+      "files": 2,
+      "hash": "2ece03c8d9daa4c0f681f724c84206d8e2783b5d41425d23719a0c9bfd71d259",
+      "acquired": "2026-12-21T04:03:13+00:00",
+      "processed": "2026-12-21T04:03:17+00:00",
+      "updated": null,
+      "checked": "2026-12-21T04:03:17+00:00",
+      "published": "2026-12-21T04:04:10Z",
+      "log": [
+        {
+          "time": "2026-12-21T04:03:17+00:00",
+          "hash": "2ece03c8d9",
+          "coverage": "2115 段河流或湖面 · 235 个点位"
+        }
+      ]
+    },
+    "terrain": {
+      "name": "分层设色与山体阴影",
+      "source": "AWS Terrain Tiles",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "kind": "高程派生",
+      "period": "多期合成 · 年份未知",
+      "coverage": "全球与东亚 · 376 张图块",
+      "limit": "Mapzen，SRTM、GMTED2010、ETOPO1 等。地形采用相对明暗与分层插色，低于海平面的洼地可能呈蓝色，不用于精密测高。",
+      "size": 3921310,
+      "files": 376,
+      "hash": "5d6a271e1126cdb4d33f64c5bb26ceae29026bcfc5523a234d1418db36459c91",
+      "acquired": "2026-12-21T04:03:43+00:00",
+      "processed": "2026-12-21T04:03:57+00:00",
+      "updated": null,
+      "checked": "2026-12-21T04:03:57+00:00",
+      "published": "2026-12-21T04:04:10Z",
+      "log": [
+        {
+          "time": "2026-12-21T04:03:57+00:00",
+          "hash": "5d6a271e11",
+          "coverage": "全球与东亚 · 376 张图块"
+        }
+      ]
+    }
+  }
+}
