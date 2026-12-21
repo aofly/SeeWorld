@@ -1,0 +1,9 @@
+.cache/
+.venv/
+node_modules/
+dist/
+public/data/
+__pycache__/
+.env*
+test-results/
+.ruff_cache/
